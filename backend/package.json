@@ -1,0 +1,33 @@
+{
+  "name": "school-election-portal-backend",
+  "version": "1.1.0",
+  "private": true,
+  "description": "API for the School Election Portal: register-checked sign-in, one vote per position, live aggregate results and a server-checked admin view.",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node --watch server.js",
+    "seed": "node scripts/seed.js",
+    "init-env": "node scripts/init-env.js",
+    "hash-password": "node scripts/hash-password.js",
+    "test": "node --test \"test/*.test.js\"",
+    "lint": "eslint ."
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "license": "MIT",
+  "dependencies": {
+    "bcryptjs": "^2.4.3",
+    "better-sqlite3": "^12.4.1",
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.5",
+    "express": "^5.1.0",
+    "express-rate-limit": "^7.5.1"
+  },
+  "devDependencies": {
+    "@eslint/js": "^9.12.0",
+    "eslint": "^9.12.0",
+    "globals": "^15.11.0"
+  }
+}

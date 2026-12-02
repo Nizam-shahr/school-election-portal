@@ -1,0 +1,91 @@
+{
+  "id": "2025-10-11-nacos-al-hikmah",
+  "title": "NACOS Al-Hikmah University Executive Election 2025",
+  "date": "2025-10-11",
+  "organisation": "NACOS, Al-Hikmah University",
+  "registerSize": 569,
+  "verifiedVoters": 260,
+  "turnoutPercent": 45.7,
+  "validVotes": 1005,
+  "notes": "Results were recounted in a post-election audit. Only votes from accounts on the member register with a valid institutional email were counted, and where a voter cast more than one vote for the same position only their first vote was kept. Individual voter identities and ballots are not published.",
+  "positions": [
+    {
+      "title": "President",
+      "totalVotes": 260,
+      "contestants": [
+        {
+          "name": "Alowonle Olayinka Abdulrazzak",
+          "votes": 101,
+          "percent": 38.8,
+          "winner": true
+        },
+        {
+          "name": "Buhari Muhammad Maaji",
+          "votes": 81,
+          "percent": 31.2,
+          "winner": false
+        },
+        {
+          "name": "Fadlullah Folajomi Babalola",
+          "votes": 78,
+          "percent": 30.0,
+          "winner": false
+        }
+      ]
+    },
+    {
+      "title": "Vice President",
+      "totalVotes": 254,
+      "contestants": [
+        {
+          "name": "Sadiq Fareedah Adedoyin",
+          "votes": 132,
+          "percent": 52.0,
+          "winner": true
+        },
+        {
+          "name": "Abubakar Fatihu Olanrewaju",
+          "votes": 122,
+          "percent": 48.0,
+          "winner": false
+        }
+      ]
+    },
+    {
+      "title": "Senate President",
+      "totalVotes": 247,
+      "contestants": [
+        {
+          "name": "Isah Ahmad",
+          "votes": 136,
+          "percent": 55.1,
+          "winner": true
+        },
+        {
+          "name": "Sulayman Umar Toyin",
+          "votes": 111,
+          "percent": 44.9,
+          "winner": false
+        }
+      ]
+    },
+    {
+      "title": "Treasurer",
+      "totalVotes": 244,
+      "contestants": [
+        {
+          "name": "Abubakar Faruku Saad",
+          "votes": 123,
+          "percent": 50.4,
+          "winner": true
+        },
+        {
+          "name": "Surajo Umar Sadiq",
+          "votes": 121,
+          "percent": 49.6,
+          "winner": false
+        }
+      ]
+    }
+  ]
+}

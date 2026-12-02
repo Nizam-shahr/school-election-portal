@@ -1,0 +1,14 @@
+{
+  "name": "school-election-portal",
+  "version": "1.1.0",
+  "private": true,
+  "description": "School Election Portal: register-checked student elections with privacy-preserving published results.",
+  "scripts": {
+    "test": "node --test \"tests/*.test.mjs\" && npm --prefix backend test",
+    "test:privacy": "node --test \"tests/*.test.mjs\"",
+    "scan:secrets": "node scripts/secret-scan.mjs",
+    "lint": "npm --prefix backend run lint && npm --prefix frontend run lint",
+    "build": "npm --prefix frontend run build"
+  },
+  "license": "MIT"
+}

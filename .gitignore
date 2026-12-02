@@ -1,0 +1,37 @@
+# Secrets: only the .env.example templates are committed
+.env*
+!.env.example
+*.pem
+*.key
+serviceAccountKey*.json
+*firebase-adminsdk*.json
+
+# Dependencies and build output
+node_modules/
+.next/
+out/
+build/
+coverage/
+*.tsbuildinfo
+next-env.d.ts
+
+# Databases and data exports: never commit real data
+*.db
+*.db-*
+*.sqlite
+*.sqlite*
+backend/data/
+data/raw/
+*.csv
+*.xlsx
+exports/
+*export*.json
+*votes*.json
+*backup*.json
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+npm-debug.log*
